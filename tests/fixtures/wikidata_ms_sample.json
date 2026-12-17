@@ -1,0 +1,20 @@
+{
+  "head": {"vars": ["item", "fips", "site"]},
+  "results": {"bindings": [
+    {"item": {"type": "uri", "value": "http://www.wikidata.org/entity/Q484536"},
+     "fips": {"type": "literal", "value": "28081"},
+     "site": {"type": "uri", "value": "http://www.leecoms.com/"}},
+    {"item": {"type": "uri", "value": "http://www.wikidata.org/entity/Q981998"},
+     "fips": {"type": "literal", "value": "2874840"},
+     "site": {"type": "uri", "value": "https://www.tupeloms.gov/"}},
+    {"item": {"type": "uri", "value": "http://www.wikidata.org/entity/Q981998"},
+     "fips": {"type": "literal", "value": "2874840"},
+     "site": {"type": "uri", "value": "http://tupelo.example.com/home"}},
+    {"item": {"type": "uri", "value": "http://www.wikidata.org/entity/Q981998"},
+     "fips": {"type": "literal", "value": "2874840"},
+     "site": {"type": "uri", "value": "https://www.tupeloms.gov/"}},
+    {"item": {"type": "uri", "value": "http://www.wikidata.org/entity/Q808870"},
+     "fips": {"type": "literal", "value": "2804020"},
+     "site": {"type": "uri", "value": "https://www.baystlouis-ms.gov"}}
+  ]}
+}

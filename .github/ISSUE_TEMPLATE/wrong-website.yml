@@ -1,0 +1,21 @@
+name: Wrong or missing website
+description: A city or county's website is wrong, missing, or dead in our list
+title: "[site] "
+labels: [data]
+body:
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: City, town or county
+      placeholder: Tupelo, MS
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Correct official website (or "none")
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How do you know?
+      description: A link from the state, county, or municipal league is ideal.

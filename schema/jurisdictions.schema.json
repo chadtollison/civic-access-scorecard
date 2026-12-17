@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/chadtollison/civic-access-scorecard/schema/jurisdictions.schema.json",
+  "title": "Local government jurisdictions for one state",
+  "description": "Contract between the site-list pipeline and its consumers (scanner, dashboard). Bump schema_version on any breaking change.",
+  "type": "object",
+  "required": ["schema_version", "state", "built_at", "sources", "jurisdictions"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "state": {"type": "string", "pattern": "^[A-Z]{2}$"},
+    "built_at": {"type": "string", "format": "date-time"},
+    "checked_at": {"type": "string", "format": "date-time"},
+    "sources": {"type": "array", "items": {"type": "string"}},
+    "jurisdictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "state", "name", "type", "county", "counties", "url_status"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[0-9]{5}([0-9]{2})?$", "description": "Census GEOID: 5 digits for a county, 7 for a place. Stable primary key."},
+          "state": {"type": "string", "pattern": "^[A-Z]{2}$"},
+          "name": {"type": "string", "description": "Counties keep 'County'; places drop the type suffix."},
+          "type": {"enum": ["county", "city", "town", "village", "other"]},
+          "county": {"type": "string", "description": "County with the largest share of the population."},
+          "counties": {"type": "array", "items": {"type": "string"}, "description": "All counties the jurisdiction spans, largest share first."},
+          "population_2024": {"type": ["integer", "null"], "minimum": 0},
+          "website": {"type": "string", "description": "Official site, normalized. Empty if none known."},
+          "website_source": {"type": "string", "description": "wikidata | manual | the citation from overrides.csv | 'manual: confirmed no site'"},
+          "url_status": {"enum": ["unchecked", "no_url", "ok", "parked", "blocked", "error", "tls_error", "unreachable"]},
+          "http_status": {"type": ["integer", "null"]},
+          "final_url": {"type": "string", "description": "Where the website redirected to on the last check."},
+          "checked_at": {"type": "string"},
+          "notes": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "civic-access-scorecard"
+version = "0.1.0"
+description = "WCAG 2.1 AA accessibility scores for local government websites."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []  # runtime is standard library only, see docs/adr/0002
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.6", "mypy>=1.10"]
+
+[project.scripts]
+civic-scorecard = "civic_scorecard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = ["network: hits the live internet (deselected in CI)"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "PT"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["src"]

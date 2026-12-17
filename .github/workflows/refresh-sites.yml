@@ -1,0 +1,49 @@
+name: Refresh site list
+
+# Monthly: rebuild from Census + Wikidata, re-check every URL, and open a PR with
+# the diff so a human reviews every change before it is published.
+on:
+  schedule:
+    - cron: "0 9 1 * *"
+  workflow_dispatch:
+    inputs:
+      state:
+        description: Postal code
+        default: MS
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      STATE: ${{ inputs.state || 'MS' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -e .
+      - run: civic-scorecard build --state "$STATE"
+      - run: civic-scorecard check --state "$STATE"
+      - run: civic-scorecard validate --state "$STATE"
+      - id: summary
+        run: |
+          {
+            echo 'body<<EOF'
+            civic-scorecard summary --state "$STATE"
+            echo EOF
+          } >> "$GITHUB_OUTPUT"
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: refresh/${{ env.STATE }}
+          title: "data: refresh ${{ env.STATE }} site list"
+          commit-message: "data: refresh ${{ env.STATE }} site list"
+          body: |
+            Automated monthly refresh.
+
+            ```
+            ${{ steps.summary.outputs.body }}
+            ```

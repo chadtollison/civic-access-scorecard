@@ -1,0 +1,8 @@
+# One table per supported state. Adding a state is a config change, not a code change.
+# fips: two-digit state FIPS code. Place types are the Census name suffixes for
+# incorporated places in that state.
+
+[MS]
+name = "Mississippi"
+fips = "28"
+place_types = ["city", "town", "village"]
