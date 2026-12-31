@@ -1,7 +1,7 @@
 import pytest
 
-from civic_scorecard.models import JurisdictionType
-from civic_scorecard.sources import census
+from fairsite_scorecard.models import JurisdictionType
+from fairsite_scorecard.sources import census
 
 
 def test_parses_counties_and_places(census_text, ms):

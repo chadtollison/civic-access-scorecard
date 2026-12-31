@@ -14,9 +14,9 @@ import csv
 import io
 from collections import defaultdict
 
-from civic_scorecard.config import StateConfig
-from civic_scorecard.http import HttpClient
-from civic_scorecard.models import Jurisdiction, JurisdictionType
+from fairsite_scorecard.config import StateConfig
+from fairsite_scorecard.http import HttpClient
+from fairsite_scorecard.models import Jurisdiction, JurisdictionType
 
 URL_TEMPLATE = (
     "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/"

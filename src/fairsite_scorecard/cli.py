@@ -1,4 +1,4 @@
-"""Command line entry point: `civic-scorecard <command> --state MS`."""
+"""Command line entry point: `fairsite-scorecard <command> --state MS`."""
 
 from __future__ import annotations
 
@@ -8,13 +8,13 @@ import logging
 import sys
 from collections.abc import Sequence
 
-from civic_scorecard import pipeline, store, validate
-from civic_scorecard.config import UnknownStateError, get_state
-from civic_scorecard.http import UrllibClient
+from fairsite_scorecard import pipeline, store, validate
+from fairsite_scorecard.config import UnknownStateError, get_state
+from fairsite_scorecard.http import UrllibClient
 
 
 def _parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser(prog="civic-scorecard", description=__doc__)
+    p = argparse.ArgumentParser(prog="fairsite-scorecard", description=__doc__)
     p.add_argument("-v", "--verbose", action="store_true")
     sub = p.add_subparsers(dest="command", required=True)
 

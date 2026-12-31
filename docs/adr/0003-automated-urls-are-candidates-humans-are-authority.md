@@ -17,5 +17,5 @@ tourism sites listed as the official site, deep links.
 ## Consequences
 - Publishing a score against the wrong site would be unfair to that
   government, so every row is traceable to a source and a check result.
-- The review queue (`civic-scorecard review`) is the human workload, and it
+- The review queue (`fairsite-scorecard review`) is the human workload, and it
   shrinks permanently as overrides accumulate.

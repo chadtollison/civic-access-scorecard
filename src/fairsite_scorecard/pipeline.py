@@ -11,11 +11,11 @@ import logging
 from collections import Counter
 from datetime import UTC, datetime
 
-from civic_scorecard import linkcheck, resolve, store
-from civic_scorecard.config import StateConfig
-from civic_scorecard.http import HttpClient
-from civic_scorecard.models import Jurisdiction
-from civic_scorecard.sources import census, overrides, wikidata
+from fairsite_scorecard import linkcheck, resolve, store
+from fairsite_scorecard.config import StateConfig
+from fairsite_scorecard.http import HttpClient
+from fairsite_scorecard.models import Jurisdiction
+from fairsite_scorecard.sources import census, overrides, wikidata
 
 log = logging.getLogger(__name__)
 OVERRIDES_NAME = "overrides.csv"

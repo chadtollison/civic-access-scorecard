@@ -1,7 +1,7 @@
 import io
 import urllib.error
 
-from civic_scorecard.http import UrllibClient
+from fairsite_scorecard.http import UrllibClient
 
 
 class _Resp(io.BytesIO):

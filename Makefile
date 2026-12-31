@@ -13,17 +13,17 @@ lint:
 type:
 	mypy
 test:
-	pytest --cov=civic_scorecard --cov-report=term-missing
+	pytest --cov=fairsite_scorecard --cov-report=term-missing
 fmt:
 	ruff check --fix . && ruff format .
 
 build:              ## rebuild list for $(STATE) from Census + Wikidata + overrides
-	civic-scorecard build --state $(STATE)
+	fairsite-scorecard build --state $(STATE)
 links:              ## link-check every website for $(STATE)
-	civic-scorecard check --state $(STATE)
+	fairsite-scorecard check --state $(STATE)
 validate:
-	civic-scorecard validate --state $(STATE)
+	fairsite-scorecard validate --state $(STATE)
 summary:
-	civic-scorecard summary --state $(STATE)
+	fairsite-scorecard summary --state $(STATE)
 review:             ## rows a human needs to look at, as CSV
-	civic-scorecard review --state $(STATE)
+	fairsite-scorecard review --state $(STATE)

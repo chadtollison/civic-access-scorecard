@@ -10,7 +10,7 @@ import urllib.request
 from dataclasses import dataclass, field
 from typing import Protocol
 
-USER_AGENT = "civic-access-scorecard/0.1 (+https://github.com/chadtollison/civic-access-scorecard)"
+USER_AGENT = "fairsite-scorecard/0.1 (+https://github.com/chadtollison/fairsite-scorecard)"
 
 
 @dataclass(slots=True)

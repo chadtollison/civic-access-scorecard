@@ -12,7 +12,7 @@
 ## Layout
 
 ```
-src/civic_scorecard/
+src/fairsite_scorecard/
   models.py        Jurisdiction, JurisdictionType, UrlStatus. No I/O.
   config.py        Loads config/states.toml.
   http.py          HttpClient protocol + urllib implementation with retries.
@@ -25,7 +25,7 @@ src/civic_scorecard/
   validate.py      Dataset invariants (CI gate).
   store.py         Deterministic, atomic JSON + CSV writer/reader.
   pipeline.py      Stage orchestration: build, check.
-  cli.py           `civic-scorecard` entry point.
+  cli.py           `fairsite-scorecard` entry point.
 ```
 
 Dependency direction is one-way: `cli → pipeline → {sources, resolve,

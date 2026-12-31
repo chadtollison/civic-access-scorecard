@@ -1,4 +1,4 @@
-from civic_scorecard import cli
+from fairsite_scorecard import cli
 
 
 def test_unknown_state_exits_2(capsys):
@@ -7,13 +7,13 @@ def test_unknown_state_exits_2(capsys):
 
 
 def test_config_has_mississippi():
-    from civic_scorecard.config import get_state
+    from fairsite_scorecard.config import get_state
 
     assert get_state("ms").fips == "28"
 
 
 def test_read_commands_on_built_dataset(ms, fake_http, monkeypatch, capsys):
-    from civic_scorecard import pipeline
+    from fairsite_scorecard import pipeline
 
     pipeline.build(ms, fake_http)
     monkeypatch.setattr(cli, "get_state", lambda _code: ms)

@@ -3,9 +3,9 @@
 import csv
 import json
 
-from civic_scorecard import pipeline, store, validate
-from civic_scorecard.http import Response
-from civic_scorecard.models import UrlStatus
+from fairsite_scorecard import pipeline, store, validate
+from fairsite_scorecard.http import Response
+from fairsite_scorecard.models import UrlStatus
 
 
 def test_build_check_roundtrip(ms, fake_http):

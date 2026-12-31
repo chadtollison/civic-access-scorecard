@@ -9,8 +9,8 @@ from collections.abc import Callable, Iterable
 from dataclasses import dataclass
 from datetime import UTC, datetime
 
-from civic_scorecard.http import HttpClient, Response
-from civic_scorecard.models import Jurisdiction, UrlStatus
+from fairsite_scorecard.http import HttpClient, Response
+from fairsite_scorecard.models import Jurisdiction, UrlStatus
 
 BROWSER_HEADERS = {"Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8"}
 MAX_BODY = 200_000

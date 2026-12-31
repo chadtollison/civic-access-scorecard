@@ -3,7 +3,7 @@ requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "civic-access-scorecard"
+name = "fairsite-scorecard"
 version = "0.1.0"
 description = "WCAG 2.1 AA accessibility scores for local government websites."
 readme = "README.md"
@@ -14,7 +14,7 @@ dependencies = []  # runtime is standard library only, see docs/adr/0002
 dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.6", "mypy>=1.10"]
 
 [project.scripts]
-civic-scorecard = "civic_scorecard.cli:main"
+fairsite-scorecard = "fairsite_scorecard.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
