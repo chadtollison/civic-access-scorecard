@@ -1,13 +1,13 @@
-# Civic Access Scorecard
+# FAIrSite Scorecard
 
-[![CI](https://github.com/chadtollison/civic-access-scorecard/actions/workflows/ci.yml/badge.svg)](https://github.com/chadtollison/civic-access-scorecard/actions/workflows/ci.yml)
+[![CI](https://github.com/chadtollison/fairsite-scorecard/actions/workflows/ci.yml/badge.svg)](https://github.com/chadtollison/fairsite-scorecard/actions/workflows/ci.yml)
 
 Open, reproducible accessibility scores (WCAG 2.1 AA) for local government
 websites, starting with every county and incorporated municipality in
 Mississippi. Under the DOJ's ADA Title II rule, state and local governments must
 meet WCAG 2.1 AA online; this project measures where they stand.
 
-Companion to [Civic Access](https://github.com/chadtollison), which does the
+Companion to [FAIrSite](https://github.com/chadtollison), which does the
 remediation work.
 
 ## Roadmap

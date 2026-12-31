@@ -11,8 +11,8 @@ import urllib.parse
 from collections import defaultdict
 from typing import Any
 
-from civic_scorecard.config import StateConfig
-from civic_scorecard.http import HttpClient
+from fairsite_scorecard.config import StateConfig
+from fairsite_scorecard.http import HttpClient
 
 ENDPOINT = "https://query.wikidata.org/sparql"
 

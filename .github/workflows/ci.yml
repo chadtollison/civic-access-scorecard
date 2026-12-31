@@ -28,7 +28,7 @@ jobs:
       - run: ruff check .
       - run: ruff format --check .
       - run: mypy
-      - run: pytest --cov=civic_scorecard --cov-report=term-missing --cov-fail-under=90
+      - run: pytest --cov=fairsite_scorecard --cov-report=term-missing --cov-fail-under=90
 
   data:
     # Published datasets must always pass invariants, whoever edited them.
@@ -44,5 +44,5 @@ jobs:
           shopt -s nullglob
           for f in data/states/*/jurisdictions.json; do
             st=$(basename "$(dirname "$f")")
-            civic-scorecard validate --state "$st"
+            fairsite-scorecard validate --state "$st"
           done

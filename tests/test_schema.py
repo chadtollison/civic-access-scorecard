@@ -4,8 +4,8 @@ import json
 from dataclasses import fields
 from pathlib import Path
 
-from civic_scorecard.models import Jurisdiction, JurisdictionType, UrlStatus
-from civic_scorecard.store import SCHEMA_VERSION
+from fairsite_scorecard.models import Jurisdiction, JurisdictionType, UrlStatus
+from fairsite_scorecard.store import SCHEMA_VERSION
 
 SCHEMA = json.loads(
     (Path(__file__).parents[1] / "schema" / "jurisdictions.schema.json").read_text()

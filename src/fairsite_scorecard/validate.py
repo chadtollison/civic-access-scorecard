@@ -5,8 +5,8 @@ from __future__ import annotations
 import re
 from collections import Counter
 
-from civic_scorecard.config import StateConfig
-from civic_scorecard.models import Jurisdiction, JurisdictionType
+from fairsite_scorecard.config import StateConfig
+from fairsite_scorecard.models import Jurisdiction, JurisdictionType
 
 _URL = re.compile(r"^https?://[a-z0-9.-]+\.[a-z]{2,}(/\S*)?$")
 

@@ -1,13 +1,13 @@
 import pytest
 
-from civic_scorecard.models import Jurisdiction, JurisdictionType, UrlStatus
-from civic_scorecard.resolve import (
+from fairsite_scorecard.models import Jurisdiction, JurisdictionType, UrlStatus
+from fairsite_scorecard.resolve import (
     apply_sources,
     carry_forward_checks,
     normalize_url,
     pick_website,
 )
-from civic_scorecard.sources.overrides import Override
+from fairsite_scorecard.sources.overrides import Override
 
 
 def j(id="2874840", website=""):

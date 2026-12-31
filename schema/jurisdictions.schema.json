@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/chadtollison/civic-access-scorecard/schema/jurisdictions.schema.json",
+  "$id": "https://github.com/chadtollison/fairsite-scorecard/schema/jurisdictions.schema.json",
   "title": "Local government jurisdictions for one state",
   "description": "Contract between the site-list pipeline and its consumers (scanner, dashboard). Bump schema_version on any breaking change.",
   "type": "object",

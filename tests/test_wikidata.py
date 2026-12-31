@@ -1,4 +1,4 @@
-from civic_scorecard.sources import wikidata
+from fairsite_scorecard.sources import wikidata
 
 
 def test_parse_groups_and_dedupes(wikidata_payload):

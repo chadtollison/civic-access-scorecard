@@ -1,6 +1,6 @@
 import pytest
 
-from civic_scorecard.sources import overrides
+from fairsite_scorecard.sources import overrides
 
 HEADER = "id,name,website,source,notes\n"
 

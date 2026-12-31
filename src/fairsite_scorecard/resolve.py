@@ -6,8 +6,8 @@ import re
 from collections.abc import Iterable, Mapping
 from urllib.parse import urlsplit
 
-from civic_scorecard.models import Jurisdiction, UrlStatus
-from civic_scorecard.sources.overrides import Override
+from fairsite_scorecard.models import Jurisdiction, UrlStatus
+from fairsite_scorecard.sources.overrides import Override
 
 _SCHEME = re.compile(r"^https?://", re.I)
 # Domain endings that signal an official government host. Lower rank = preferred.

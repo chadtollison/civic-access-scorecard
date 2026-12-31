@@ -6,8 +6,8 @@ from pathlib import Path
 
 import pytest
 
-from civic_scorecard.config import StateConfig
-from civic_scorecard.http import Response
+from fairsite_scorecard.config import StateConfig
+from fairsite_scorecard.http import Response
 
 FIXTURES = Path(__file__).parent / "fixtures"
 

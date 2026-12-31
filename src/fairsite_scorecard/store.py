@@ -15,7 +15,7 @@ from dataclasses import fields
 from pathlib import Path
 from typing import Any
 
-from civic_scorecard.models import Jurisdiction
+from fairsite_scorecard.models import Jurisdiction
 
 SCHEMA_VERSION = 1
 JSON_NAME = "jurisdictions.json"

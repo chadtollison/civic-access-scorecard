@@ -26,14 +26,14 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install -e .
-      - run: civic-scorecard build --state "$STATE"
-      - run: civic-scorecard check --state "$STATE"
-      - run: civic-scorecard validate --state "$STATE"
+      - run: fairsite-scorecard build --state "$STATE"
+      - run: fairsite-scorecard check --state "$STATE"
+      - run: fairsite-scorecard validate --state "$STATE"
       - id: summary
         run: |
           {
             echo 'body<<EOF'
-            civic-scorecard summary --state "$STATE"
+            fairsite-scorecard summary --state "$STATE"
             echo EOF
           } >> "$GITHUB_OUTPUT"
       - uses: peter-evans/create-pull-request@v7

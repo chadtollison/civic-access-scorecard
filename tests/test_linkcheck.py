@@ -4,9 +4,9 @@ from datetime import UTC, datetime
 
 import pytest
 
-from civic_scorecard.http import Response
-from civic_scorecard.linkcheck import check_all, check_one, classify
-from civic_scorecard.models import Jurisdiction, JurisdictionType, UrlStatus
+from fairsite_scorecard.http import Response
+from fairsite_scorecard.linkcheck import check_all, check_one, classify
+from fairsite_scorecard.models import Jurisdiction, JurisdictionType, UrlStatus
 
 
 @pytest.mark.parametrize(

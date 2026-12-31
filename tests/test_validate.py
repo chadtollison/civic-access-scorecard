@@ -1,5 +1,5 @@
-from civic_scorecard.models import Jurisdiction, JurisdictionType
-from civic_scorecard.validate import check
+from fairsite_scorecard.models import Jurisdiction, JurisdictionType
+from fairsite_scorecard.validate import check
 
 
 def row(**kw):
